@@ -11,6 +11,16 @@ const eslintConfig = defineConfig([
     "build/**",
     "next-env.d.ts",
   ]),
+  {
+    extends: "next/core-web-vitals",
+    rules: {
+      "no-unused-vars": "warn",
+      "react/no-unescaped-entities": "off",
+      "react/prop-types": "off",
+    },
+  },
 ]);
 
 export default eslintConfig;
+
+
